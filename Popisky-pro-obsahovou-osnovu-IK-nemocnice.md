@@ -1,6 +1,8 @@
 
 Zde jsou popisy a pokyny ke zpracování jednotlivých kapitol a podkapitol informační koncepce nemocnice podle připravené šablony.
 
+Šablona osnovy IK nemocnice je zde [diginemocnice/ik-nemocnice/sablona-ik-nemocnice-ovs.md at main · egdilna/diginemocnice](https://github.com/egdilna/diginemocnice/blob/main/ik-nemocnice/sablona-ik-nemocnice-ovs.md)
+
 -------
 
 
